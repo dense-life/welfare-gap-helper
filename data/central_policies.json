@@ -2,7 +2,7 @@
   "schema_version": 1,
   "dataset_status": "official_central_api_sync",
   "source": "한국사회보장정보원 중앙부처복지서비스 API",
-  "updated_at": "2026-11-29T23:47:04+0000",
+  "updated_at": "2026-12-06T23:59:36+0000",
   "api_count": 461,
   "detail_sample_count": 0,
   "programs": [
@@ -4507,6 +4507,21 @@
       }
     },
     {
+      "id": "central-WLF00001183",
+      "servId": "WLF00001183",
+      "title": "다문화보육료지원",
+      "source": "한국사회보장정보원 중앙부처복지서비스 API",
+      "program_level": "central",
+      "api_record": true,
+      "region": "전국",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001183&wlfareInfoReldBztpCd=01",
+      "detail": {
+        "summary": "어린이집을 이용하는 다문화 가정의 영유아 자녀에게 보육료를 지원하여 부모의 양육에 대한 부담을 덜고, 부모가 원활한 경제활동을 할 수 있도록 돕습니다.",
+        "contact": "02-6222-6060",
+        "department": "교육부"
+      }
+    },
+    {
       "id": "central-WLF00006251",
       "servId": "WLF00006251",
       "title": "중증장애인확인서 발급",
@@ -5989,21 +6004,6 @@
         "summary": "수술 또는 입원이 필요한 중한 질병 또는 부상으로 당해 의료비를 감당하기 곤란한 사람에게 의료비 및 약제비를 지원함으로써 위기상황에서 벗어날 수 있도록 합니다.",
         "contact": "129",
         "department": "보건복지부"
-      }
-    },
-    {
-      "id": "central-WLF00001183",
-      "servId": "WLF00001183",
-      "title": "다문화보육료지원",
-      "source": "한국사회보장정보원 중앙부처복지서비스 API",
-      "program_level": "central",
-      "api_record": true,
-      "region": "전국",
-      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001183&wlfareInfoReldBztpCd=01",
-      "detail": {
-        "summary": "어린이집을 이용하는 다문화 가정의 영유아 자녀에게 보육료를 지원하여 부모의 양육에 대한 부담을 덜고, 부모가 원활한 경제활동을 할 수 있도록 돕습니다.",
-        "contact": "02-6222-6060",
-        "department": "교육부"
       }
     },
     {
