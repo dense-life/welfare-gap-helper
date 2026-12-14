@@ -2,7 +2,7 @@
   "schema_version": 1,
   "dataset_status": "official_central_api_sync",
   "source": "한국사회보장정보원 중앙부처복지서비스 API",
-  "updated_at": "2026-12-06T23:59:36+0000",
+  "updated_at": "2026-12-14T07:25:58+0000",
   "api_count": 461,
   "detail_sample_count": 0,
   "programs": [
@@ -4507,6 +4507,21 @@
       }
     },
     {
+      "id": "central-WLF00005858",
+      "servId": "WLF00005858",
+      "title": "임신 사전건강관리 지원사업",
+      "source": "한국사회보장정보원 중앙부처복지서비스 API",
+      "program_level": "central",
+      "api_record": true,
+      "region": "전국",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005858&wlfareInfoReldBztpCd=01",
+      "detail": {
+        "summary": "임신 및 출산에 장애가 될 수 있는 건강위험요인의 조기 발견 기회를 제공하고, 임신전 건강관리를 위한 의료.보건학적 지원을 통해 건강한 임신 출산 환경을 조성합니다.",
+        "contact": "129",
+        "department": "보건복지부"
+      }
+    },
+    {
       "id": "central-WLF00001183",
       "servId": "WLF00001183",
       "title": "다문화보육료지원",
@@ -4549,21 +4564,6 @@
         "summary": "환경오염피해자의 환경오염으로 인한 피해 입증 및 손해배상이 어려운 피해자들에게 신속하고 실효적인 피해구제를 통해 경제적인 부담을 줄여줍니다.",
         "contact": "1555-4582",
         "department": "기후에너지환경부"
-      }
-    },
-    {
-      "id": "central-WLF00005858",
-      "servId": "WLF00005858",
-      "title": "임신 사전건강관리 지원사업",
-      "source": "한국사회보장정보원 중앙부처복지서비스 API",
-      "program_level": "central",
-      "api_record": true,
-      "region": "전국",
-      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005858&wlfareInfoReldBztpCd=01",
-      "detail": {
-        "summary": "임신 및 출산에 장애가 될 수 있는 건강위험요인의 조기 발견 기회를 제공하고, 임신전 건강관리를 위한 의료.보건학적 지원을 통해 건강한 임신 출산 환경을 조성합니다.",
-        "contact": "129",
-        "department": "보건복지부"
       }
     },
     {
